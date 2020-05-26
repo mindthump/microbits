@@ -5,8 +5,6 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-venv/
-
 # C extensions
 *.so
 
@@ -142,3 +140,10 @@ dmypy.json
 # Cython debug symbols
 cython_debug/
 
+/.idea/.gitignore
+/.idea/microbits.iml
+/.idea/libraries/MicroPython.xml
+/.idea/misc.xml
+/.idea/modules.xml
+/.idea/inspectionProfiles/profiles_settings.xml
+/.idea/vcs.xml

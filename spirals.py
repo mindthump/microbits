@@ -2,7 +2,7 @@ from microbit import *
 
 spiral = [0, 1, 2, 3, 4, 9, 14, 19, 24, 23, 22, 21, 20, 15, 10, 5, 6, 7, 8, 13, 18, 17, 16, 11, 12]
 
-pause = 125
+pause = 50
 
 
 def run_sequence(sequence, brightness):
